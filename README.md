@@ -1,15 +1,17 @@
 # Matheus Simões
 
-**UX/UI Designer** com noções de código para conversar com devs, propor layouts viáveis e entender o que dá para construir.
+**Product Designer** com noções de código para conversar com devs, propor layouts viáveis e entender o que dá para construir.
 
-Desenho fluxos, wireframes e protótipos no Figma. Uso HTML, CSS, JavaScript, Python e SQL no dia a dia para dialogar com desenvolvedores e testar ideias antes de virarem tela.
+Desenho produtos digitais do problema à entrega: pesquisa, fluxos, wireframes e protótipos no Figma. Uso HTML, CSS, JavaScript, Python e SQL para dialogar com desenvolvedores e testar ideias antes de virarem tela.
 
-🔗 [Portfólio](https://mattsux.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mathssimoes/)
+[Portfólio](https://mattsux.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mathssimoes/)
 
 ## Projetos
 
-- **Gestão App** (Next.js, TypeScript, Supabase): app pessoal de gestão de projetos e tarefas, em PWA, com kanban, captura rápida e apoio de IA. [Demo](https://gestao-app-amber.vercel.app) (pede login)
-- **Forza Rivals Ranking** (JavaScript): ferramenta para registrar tempos de corrida e comparar carros por pista. [Demo](https://forza-rivals-ranking.vercel.app)
+- **trequi** (Next.js, TypeScript, Supabase): gestão pessoal de projetos e tarefas, em PWA, com kanban, captura rápida e apoio de IA. [Repositório](https://github.com/matts-kaiban/gestao-app) · [Demo](https://gestao-app-amber.vercel.app) (pede login)
+- **Forza Rivals Ranking** (JavaScript, Vite): ferramenta para registrar tempos e comparar carros por pista. [Repositório](https://github.com/matts-kaiban/forza-rivals-ranking) · [Demo](https://forza-rivals-ranking.vercel.app)
+
+Parte do meu trabalho profissional é privada e não aparece aqui. Os cases estão no [portfólio](https://mattsux.vercel.app).
 
 ## Formação em tecnologia
 
